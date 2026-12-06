@@ -200,6 +200,7 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 #### top
 
 * [bottom](https://github.com/ClementTsang/bottom) - Yet another cross-platform graphical process/system monitor.
+* [maqam-pulse](https://github.com/csa7mdm/maqam-pulse) - 558 KB zero-dependency pure-Rust desktop system health monitor, Pomodoro focus DSP, and sub-60ms local MCP 2.0 diagnostic server.
 * [ytop](https://github.com/cjbassi/ytop) (no longer maintained) - A TUI system monitor written in Rust
 * [zenith](https://github.com/bvaisvil/zenith) - A terminal system monitor with zoomable charts
 
