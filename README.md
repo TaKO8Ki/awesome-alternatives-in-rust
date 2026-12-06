@@ -247,6 +247,7 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 #### [codemod](https://github.com/facebookarchive/codemod)
 
+* [ap](https://github.com/xgbtxy/ap) - Tree-sitter AST mapper, symbol-level reader, atomic code splicer, and 37-tool MCP CLI written in Rust
 * [fastmod](https://github.com/facebookincubator/fastmod) - A fast partial replacement for the codemod tool
 
 #### [jq](https://github.com/jqlang/jq)
