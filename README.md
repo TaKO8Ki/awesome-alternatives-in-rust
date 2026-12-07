@@ -13,6 +13,7 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
   - [Container](#container)
   - [Database](#database)
   - [Games](#games)
+  - [Note-taking](#note-taking)
   - [Observability](#observability)
   - [Performance](#performance)
   - [System tools](#system-tools)
@@ -51,6 +52,12 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 #### [Stockfish](https://github.com/official-stockfish/Stockfish/)
 
 * [Pleco](https://github.com/pleco-rs/Pleco) - A Rust-based re-write of the Stockfish Chess Engine 
+
+### Note-taking
+
+#### Evernote
+
+* [Knovum](https://github.com/madebyzan/knovum) - Local-first desktop knowledge base where notes, PDFs and recordings live on one canvas, transcription and OCR run on the machine, and answers cite the page or timestamp they came from.
 
 ### Observability
 
