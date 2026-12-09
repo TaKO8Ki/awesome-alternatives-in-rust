@@ -244,6 +244,7 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 * [ripgrep](https://github.com/BurntSushi/ripgrep) - ripgrep recursively searches directories for a regex pattern while respecting your gitignore
 
 ### Utilities
+- [beast-search](https://github.com/priaansh-gupta/beast-search) — Standalone Rust stealth web search, BoringSSL fetch, HTML-to-Markdown extractor, crawler, and 930-char MCP server (alternative to Chromium/Python scrapers).
 
 #### [codemod](https://github.com/facebookarchive/codemod)
 
