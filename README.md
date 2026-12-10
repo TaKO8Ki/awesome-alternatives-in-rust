@@ -257,6 +257,10 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 * [gitui](https://github.com/gitui-org/gitui) - Blazing fast terminal-ui for git written in Rust 🦀
 
+#### [T3 Code](https://github.com/pingdotgg/t3code)
+
+* [Verre](https://github.com/EveningStudy/verre) - Lightweight (~14 MB) native desktop and web UI for coding agent CLIs (Claude Code, Codex, ACP) written in Rust
+
 #### [Toggl Track](https://github.com/toggl/toggldesktop)
 
 * [Furtherance](https://github.com/unobserved-io/Furtherance) - Time-tracking app written in Rust
