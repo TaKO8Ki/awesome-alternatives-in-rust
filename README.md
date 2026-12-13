@@ -263,6 +263,10 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 ### Web
 
+#### [Discourse](https://github.com/discourse/discourse)
+
+* [NeoForum](https://github.com/karacocukk/neoforum) - Lightweight, single-binary classic forum engine written in Rust (Axum, Askama, SQLite FTS5, HTMX)
+
 #### Reddit
 
 * [Lemmy](https://github.com/LemmyNet/lemmy) - 🐀 Building a federated alternative to reddit in rust
