@@ -263,6 +263,10 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 ### Web
 
+#### [PandaDoc](https://www.pandadoc.com)
+
+* [PitchSeal](https://github.com/Bibarud/pitchseal) - Open-source, self-hosted interactive proposals, dynamic pricing, SHA-256 e-signatures, client onboarding, and native /mcp server in a single Rust binary.
+
 #### Reddit
 
 * [Lemmy](https://github.com/LemmyNet/lemmy) - 🐀 Building a federated alternative to reddit in rust
