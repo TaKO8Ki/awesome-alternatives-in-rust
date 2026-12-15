@@ -257,6 +257,10 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 * [gitui](https://github.com/gitui-org/gitui) - Blazing fast terminal-ui for git written in Rust 🦀
 
+#### [Playwright MCP](https://github.com/microsoft/playwright-mcp)
+
+* [computer-use-mini](https://github.com/joenayer/computer-use-mini) — Single-binary Rust MCP server and Chrome extension for background signed-in browser, desktop, PTY, and filesystem automation
+
 #### [Toggl Track](https://github.com/toggl/toggldesktop)
 
 * [Furtherance](https://github.com/unobserved-io/Furtherance) - Time-tracking app written in Rust
