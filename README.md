@@ -15,6 +15,7 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
   - [Games](#games)
   - [Observability](#observability)
   - [Performance](#performance)
+  - [Security tools](#security-tools)
   - [System tools](#system-tools)
   - [Terminal](#terminal)
   - [Text editors](#text-editors)
@@ -63,6 +64,12 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 #### [jMeter](https://github.com/apache/jmeter)
 
 * [drill](https://github.com/fcsonline/drill) - A HTTP load testing application written in Rust
+
+### Security tools
+
+#### [Tailscale](https://github.com/tailscale/tailscale)
+
+* [rayfish](https://github.com/rayfish/rayfish) - Peer-to-peer mesh VPN over iroh that connects devices without an account or control server
 
 ### System tools
 
