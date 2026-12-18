@@ -13,6 +13,7 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
   - [Container](#container)
   - [Database](#database)
   - [Games](#games)
+  - [Graphics](#graphics)
   - [Observability](#observability)
   - [Performance](#performance)
   - [System tools](#system-tools)
@@ -51,6 +52,12 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 #### [Stockfish](https://github.com/official-stockfish/Stockfish/)
 
 * [Pleco](https://github.com/pleco-rs/Pleco) - A Rust-based re-write of the Stockfish Chess Engine 
+
+### Graphics
+
+#### [LightBurn](https://lightburnsoftware.com/)
+
+* [SparkLine Studio](https://github.com/FerX/sparkline-studio) — Desktop CAD for laser cutting and engraving with vector drawing, part nesting and job previews
 
 ### Observability
 
