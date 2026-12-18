@@ -15,6 +15,7 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
   - [Games](#games)
   - [Observability](#observability)
   - [Performance](#performance)
+  - [Remote desktop](#remote-desktop)
   - [System tools](#system-tools)
   - [Terminal](#terminal)
   - [Text editors](#text-editors)
@@ -63,6 +64,12 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 #### [jMeter](https://github.com/apache/jmeter)
 
 * [drill](https://github.com/fcsonline/drill) - A HTTP load testing application written in Rust
+
+### Remote desktop
+
+#### TeamViewer
+
+* [tether](https://github.com/p1e2r/tether) - A self-hosted remote desktop with a web console, user accounts and single sign-on
 
 ### System tools
 
