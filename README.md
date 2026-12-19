@@ -271,6 +271,10 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 * [libreddit](https://github.com/libreddit/libreddit) - Private front-end for Reddit written in Rust
 
+#### [WordPress](https://github.com/WordPress/WordPress)
+
+* [RustyWP](https://github.com/rustywp/rustywp) - WordPress-familiar CMS in Rust with migration converter
+
 ## Development tools
 
 ### Command runners
