@@ -263,6 +263,10 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 ### Web
 
+#### [Playwright](https://github.com/microsoft/playwright)
+
+* [Diting](https://github.com/yinnho/diting) - Single-binary Rust + V8 headless web and information engine for AI agents (zero Chromium, zero Docker, zero Node.js) with Playwright CDP, Firecrawl v1/v2 API, 15-tool MCP server, native WebMCP, and 21-engine meta-search
+
 #### Reddit
 
 * [Lemmy](https://github.com/LemmyNet/lemmy) - 🐀 Building a federated alternative to reddit in rust
