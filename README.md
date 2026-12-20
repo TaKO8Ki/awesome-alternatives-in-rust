@@ -123,6 +123,10 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 * [fd](https://github.com/sharkdp/fd) - A simple, fast and user-friendly alternative to 'find'
 
+#### [frp](https://github.com/fatedier/frp)
+
+* [rfrp](https://github.com/HuChengSheng/rfrp) — A high-performance Rust reimplementation of frp’s core tunneling features with support for mixed frp and rfrp deployments
+
 #### [fzf](https://github.com/junegunn/fzf)
 
 * [skim](https://github.com/skim-rs/skim) - Fuzzy Finder in rust!
