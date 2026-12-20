@@ -135,6 +135,10 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 * [hexyl](https://github.com/sharkdp/hexyl) - A command-line hex viewer
 
+#### [Homebrew](https://github.com/Homebrew/brew)
+
+* [stout](https://github.com/neul-labs/stout) - Homebrew-compatible package manager CLI written in Rust: searches a prebuilt SQLite index and downloads bottles in parallel
+
 #### [httpie](https://github.com/httpie/cli)
 
 * [xh](https://github.com/ducaale/xh) - Friendly and fast tool for sending HTTP requests
