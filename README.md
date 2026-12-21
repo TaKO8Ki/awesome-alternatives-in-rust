@@ -187,6 +187,10 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 * [systeroid](https://github.com/orhun/systeroid) - A more powerful alternative to `sysctl` with a terminal user interface
 
+#### [Terraform](https://github.com/hashicorp/terraform)
+
+* [oxid](https://github.com/ops0-ai/oxid) - Infrastructure as code engine that runs Terraform and OpenTofu configurations with their providers, with state in SQLite or PostgreSQL
+
 #### time
 
 * [hyperfine](https://github.com/sharkdp/hyperfine) - A command-line benchmarking tool
