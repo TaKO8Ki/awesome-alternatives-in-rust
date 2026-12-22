@@ -245,6 +245,10 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 ### Utilities
 
+#### [Alfred](https://www.alfredapp.com/)
+
+* [Beamstream](https://github.com/getbeamstream/beamstream) - Keyboard launcher for macOS with clipboard history, snippets, window layouts and script extensions, written in Rust
+
 #### [codemod](https://github.com/facebookarchive/codemod)
 
 * [fastmod](https://github.com/facebookincubator/fastmod) - A fast partial replacement for the codemod tool
