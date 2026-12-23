@@ -296,6 +296,10 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 * [Ruff](https://github.com/astral-sh/ruff) - An extremely fast Python linter and code formatter written in Rust
 
+#### [jscpd](https://github.com/kucherenko/jscpd)
+
+* [fastscan](https://github.com/crimeacs/fastscan) - Sub-second near-duplicate and Type-3 code clone detector written in zero-dependency Rust
+
 #### [Prettier](https://github.com/prettier/prettier)
 
 * [dprint](https://github.com/dprint/dprint) - Pluggable and configurable code formatting platform written in Rust.
