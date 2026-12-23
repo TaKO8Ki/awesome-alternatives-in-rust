@@ -249,6 +249,10 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 * [fastmod](https://github.com/facebookincubator/fastmod) - A fast partial replacement for the codemod tool
 
+#### [draw.io](https://github.com/jgraph/drawio)
+
+* [infraloom](https://github.com/anuragstpl/infraloom) - A desktop editor for cloud and network architecture diagrams that compares them with your live AWS or Azure account
+
 #### [jq](https://github.com/jqlang/jq)
 
 * [jql](https://github.com/yamafaktory/jql) - A JSON Query Language CLI tool built with Rust 🦀
