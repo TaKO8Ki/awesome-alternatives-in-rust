@@ -12,6 +12,7 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 - [Applications](#applications)
   - [Container](#container)
   - [Database](#database)
+  - [Design](#design)
   - [Games](#games)
   - [Observability](#observability)
   - [Performance](#performance)
@@ -45,6 +46,12 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 #### [PostgreSQL](https://github.com/postgres/postgres)
 
 * [pgrust](https://github.com/malisper/pgrust) - Postgres rewritten in Rust, now passing 100% of the Postgres regression tests
+
+### Design
+
+#### Interface design editors
+
+* [DESIGN:OS Studio](https://github.com/jangtrinh/design-os-studio) - Free native Rust desktop interface design editor built on a wgpu canvas that opens and saves local .fig files, exports 8 code targets, and connects coding agents via a 39-tool local MCP server (source-available, PolyForm Shield).
 
 ### Games
 
