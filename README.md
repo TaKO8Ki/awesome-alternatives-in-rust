@@ -116,6 +116,7 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 #### du
 
+* [dsk](https://github.com/CryogenicPlanet/dsk) - Open-source disk usage tool that answers from an index that stays up to date, instead of a full scan each time
 * [dua](https://github.com/Byron/dua-cli) - View disk space usage and delete unwanted data, fast.
 * [dust](https://github.com/bootandy/dust) - A more intuitive version of du in rust
 
