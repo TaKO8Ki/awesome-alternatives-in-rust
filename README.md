@@ -153,6 +153,7 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 #### [Midnight Commander](https://github.com/MidnightCommander/mc)
 
 * [broot](https://github.com/Canop/broot) - A better way to navigate directories
+* [rc](https://github.com/hbbio/rc) — Rust Commander keeps the two-panel workflow and familiar function keys while refreshing directories as files change.
 
 #### ps
 
