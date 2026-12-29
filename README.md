@@ -66,6 +66,10 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 ### System tools
 
+#### [7-Zip](https://github.com/ip7z/7zip)
+
+* [RustyZip](https://github.com/DeveloperAnonymous/RustyZip) - A multithreaded archiver for 7z, zip, tar and more, with a desktop app and command line tool
+
 #### autojump / z
 
 * [zoxide](https://github.com/ajeetdsouza/zoxide) - A smarter cd command for your terminal.
