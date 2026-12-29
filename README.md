@@ -12,6 +12,7 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 - [Applications](#applications)
   - [Container](#container)
   - [Database](#database)
+  - [Electronics](#electronics)
   - [Games](#games)
   - [Observability](#observability)
   - [Performance](#performance)
@@ -45,6 +46,12 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 #### [PostgreSQL](https://github.com/postgres/postgres)
 
 * [pgrust](https://github.com/malisper/pgrust) - Postgres rewritten in Rust, now passing 100% of the Postgres regression tests
+
+### Electronics
+
+#### PCB editors
+
+* [CopperCraft](https://github.com/Impedance-Works/CopperCraft) - A schematic and PCB editor for complex boards, for Windows, Mac and Linux (open alpha)
 
 ### Games
 
