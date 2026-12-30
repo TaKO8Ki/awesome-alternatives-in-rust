@@ -263,6 +263,10 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 ### Web
 
+#### [Radarr](https://github.com/Radarr/Radarr) / [Sonarr](https://github.com/Sonarr/Sonarr) / [Seerr](https://github.com/seerr-team/seerr)
+
+* [Mediarr](https://github.com/boscovn/mediarr) - Single-binary self-hosted media manager and request portal with embedded SQLite, declarative TOML configuration, Prowlarr torrent scoring, and qBittorrent integration.
+
 #### Reddit
 
 * [Lemmy](https://github.com/LemmyNet/lemmy) - 🐀 Building a federated alternative to reddit in rust
