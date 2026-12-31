@@ -217,6 +217,10 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 ### Terminal
 
+#### [MobaXterm](https://mobaxterm.mobatek.net/)
+
+* [Wharfterm](https://github.com/majidninja/wharfterm) - Terminal and remote-access client: SSH, SFTP, tunnels, RDP and VNC desktops, serial and local shells in one native app
+
 #### [Spaceship](https://github.com/spaceship-prompt/spaceship-prompt)
 
 * [starship](https://github.com/starship/starship) - ☄️🌌 The minimal, blazing-fast, and infinitely customizable prompt for any shell!
