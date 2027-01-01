@@ -257,6 +257,18 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 * [gitui](https://github.com/gitui-org/gitui) - Blazing fast terminal-ui for git written in Rust 🦀
 
+#### [NotchNook](https://lo.cafe/notchnook/)
+
+* [RustyNotch](https://github.com/HANDOFLORDD/rustynotch) - Lightweight pure-Rust Direct2D Dynamic Island & desktop notch for Windows 11
+
+#### [SignalRGB](https://signalrgb.com/)
+
+* [LumenRGB](https://github.com/HANDOFLORDD/lumenrgb) - Lightweight pure-Rust Windows RGB controller for 708+ USB HID devices and DDR4/DDR5 SMBus RAM via PawnIO
+
+#### [Stremio](https://www.stremio.com/)
+
+* [RustyStreams](https://github.com/HANDOFLORDD/rustystreams) - Lightweight native Rust Windows desktop client for Stremio addons using Slint and libmpv
+
 #### [Toggl Track](https://github.com/toggl/toggldesktop)
 
 * [Furtherance](https://github.com/unobserved-io/Furtherance) - Time-tracking app written in Rust
