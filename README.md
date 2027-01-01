@@ -261,6 +261,10 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 * [Furtherance](https://github.com/unobserved-io/Furtherance) - Time-tracking app written in Rust
 
+#### Windows Taskbar
+
+* [Kiro](https://github.com/fruyorsan/Kiro) - Free, open-source Windows & Linux desktop shell with a dynamic-island notch, dock, live themes, synced lyrics, and game auto-hide
+
 ### Web
 
 #### Reddit
