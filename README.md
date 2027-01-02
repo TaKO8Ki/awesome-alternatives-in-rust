@@ -281,6 +281,10 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 ### Compilers
 
+#### [ccache](https://ccache.dev/)
+
+* [cargo-nitro](https://github.com/LunarWerxs/cargo-nitro) — Drop-in Rust build accelerator with a zero-dependency SHA-256 build cache and optional Cranelift dev-build driver.
+
 #### [TypeScript Compiler](https://github.com/microsoft/TypeScript)
 
 * [SWC](https://github.com/swc-project/swc) - A Rust-based platform for the web
