@@ -257,6 +257,10 @@ I renamed the repository to "Awesome Alternatives in Rust". The original name wa
 
 * [gitui](https://github.com/gitui-org/gitui) - Blazing fast terminal-ui for git written in Rust 🦀
 
+#### [PowerToys](https://github.com/microsoft/PowerToys)
+
+* [iagoesteevezz/toysRust](https://github.com/iagoesteevezz/toysRust) - A lightweight, drop-in replacement for Microsoft PowerToys on Windows
+
 #### [Toggl Track](https://github.com/toggl/toggldesktop)
 
 * [Furtherance](https://github.com/unobserved-io/Furtherance) - Time-tracking app written in Rust
